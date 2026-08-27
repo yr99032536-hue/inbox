@@ -1,9 +1,13 @@
 ---
 name: inbox
-description: _inbox/ 폴더의 PDF, 이미지, TXT 파일을 처리하여 공부 노트를 자동 생성하거나 기존 노트를 보강합니다. 강의 자료 PDF와 이미지는 한 장씩 읽고 교수처럼 설명하는 노트를 작성하고, 클로바 노트 텍스트는 기존 노트와 대조하여 내용을 보강합니다.
+description: "[DEPRECATED] _inbox/ 폴더의 PDF, 이미지, TXT 파일을 처리하던 레거시 학습 노트 자동화 스킬입니다."
+deprecated: true
+archived: 2026-08-28
 ---
 
 # Process Inbox
+
+> **Deprecated — 2026-08-28.** 이 스킬은 과거 `_inbox/` 기반 학습 자료 자동 변환용으로 보관만 합니다. 새 볼트에서는 실행하거나 설치하지 마세요. 현재 원자료는 `inbox/`에 넣고, 검토 후 0–7 구조의 적절한 폴더로 분류합니다. 자세한 전환 안내는 [README.md](README.md)를 확인하세요.
 
 _inbox/ 폴더의 파일을 처리하여 공부 노트로 변환합니다.
 
